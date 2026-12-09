@@ -1,241 +1,241 @@
 {
-  "report_date": "2026-12-08",
-  "prev_date": "2026-12-07",
+  "report_date": "2026-12-09",
+  "prev_date": "2026-12-08",
   "market": {
-    "taiex_proxy_change_pct": "-4.93%",
-    "taiex_proxy_close": 91.65,
-    "futures_foreign_net": -96978,
-    "futures_date": "2026-12-07"
+    "taiex_proxy_change_pct": "-0.38%",
+    "taiex_proxy_close": 91.3,
+    "futures_foreign_net": -97085,
+    "futures_date": "2026-12-08"
   },
   "top_sector": {
-    "name": "電子零組件業",
-    "net_buy_shares": 10945354
+    "name": "電子工業",
+    "net_buy_shares": 29887441
   },
   "momentum": [
     {
-      "code": "2355",
-      "foreign": 8853.2,
-      "trust": 58.0,
-      "dealer": -206.1,
-      "total": 8705.2,
-      "inst_text": "外資+8853.2張，投信+58.0張，自營-206.1張，合計+8705.2張",
-      "foreign_5d": 7907.8,
-      "trust_5d": 1106.6,
-      "dealer_5d": 1962.5,
-      "total_5d": 10976.9,
-      "margin_balance": 20544,
-      "margin_change_pct": -6.12,
-      "short_balance": 738,
-      "short_change_pct": -24.77,
-      "sbl_balance": 7817,
-      "sbl_change_1d": -89,
-      "sbl_use_rate": 1890.04,
-      "sbl_change_5d": 53,
-      "rsi": 56.9,
-      "macd": 5.219,
-      "macd_signal": 4.038,
-      "macd_hist": 1.182,
-      "k": 75.7,
-      "d": 78.0,
-      "ma20": 61.11,
-      "ma60": 51.24,
-      "ma240": 46.92,
-      "bb_upper": 76.05,
-      "bb_mid": 61.11,
-      "bb_lower": 46.18,
-      "vol_ratio": 0.7,
+      "code": "3481",
+      "foreign": 12267.7,
+      "trust": 13.0,
+      "dealer": 1495.7,
+      "total": 13776.4,
+      "inst_text": "外資+12267.7張，投信+13.0張，自營+1495.7張，合計+13776.4張",
+      "foreign_5d": 41020.6,
+      "trust_5d": 5863.4,
+      "dealer_5d": 9366.8,
+      "total_5d": 56250.8,
+      "margin_balance": 219330,
+      "margin_change_pct": 0.05,
+      "short_balance": 3248,
+      "short_change_pct": 26.58,
+      "sbl_balance": 783370,
+      "sbl_change_1d": 1370,
+      "sbl_use_rate": 57840.73,
+      "sbl_change_5d": 5573,
+      "rsi": 43.6,
+      "macd": -2.002,
+      "macd_signal": -2.577,
+      "macd_hist": 0.575,
+      "k": 53.9,
+      "d": 59.1,
+      "ma20": 34.83,
+      "ma60": 43.34,
+      "ma240": 38.24,
+      "bb_upper": 40.69,
+      "bb_mid": 34.83,
+      "bb_lower": 28.97,
+      "vol_ratio": 0.78,
       "price_5d": [
         {
-          "date": "2026-12-01",
-          "close": 71.6
-        },
-        {
           "date": "2026-12-02",
-          "close": 69.8
+          "close": 35.6
         },
         {
           "date": "2026-12-03",
-          "close": 76.7
+          "close": 37.0
         },
         {
           "date": "2026-12-04",
-          "close": 73.6
+          "close": 35.75
         },
         {
           "date": "2026-12-07",
-          "close": 67.0
+          "close": 32.9
+        },
+        {
+          "date": "2026-12-08",
+          "close": 34.05
         }
       ],
-      "pe": 21.9,
-      "pb": 1.47,
-      "div_yield": 1.49,
-      "gross_margin": 20.51,
-      "pretax_margin": 15.1,
-      "rev_yoy": 13.47,
+      "pe": 19.68,
+      "pb": 1.16,
+      "div_yield": 2.94,
+      "gross_margin": 14.85,
+      "pretax_margin": 19.64,
+      "rev_yoy": 9.62,
       "fund_axes": {
-        "yield": 4,
-        "pe": 4,
+        "yield": 6,
+        "pe": 6,
         "pb": 8,
-        "gross": 4,
+        "gross": 2,
         "pretax": 8,
+        "rev": 4
+      },
+      "fund_score": 34,
+      "fund_completeness": 100,
+      "fund_eval": "watch",
+      "close": 34.05,
+      "spread": 1.15,
+      "spread_pct": "+3.5%"
+    },
+    {
+      "code": "2412",
+      "foreign": 8258.8,
+      "trust": 19.6,
+      "dealer": 89.8,
+      "total": 8368.2,
+      "inst_text": "外資+8258.8張，投信+19.6張，自營+89.8張，合計+8368.2張",
+      "foreign_5d": -30055.9,
+      "trust_5d": 98126.7,
+      "dealer_5d": 2806.9,
+      "total_5d": 70877.7,
+      "margin_balance": 968,
+      "margin_change_pct": -4.16,
+      "short_balance": 301,
+      "short_change_pct": -0.33,
+      "sbl_balance": 36682,
+      "sbl_change_1d": 231,
+      "sbl_use_rate": 14561.73,
+      "sbl_change_5d": 193,
+      "rsi": 56.7,
+      "macd": 1.609,
+      "macd_signal": 2.17,
+      "macd_hist": -0.561,
+      "k": 43.9,
+      "d": 37.7,
+      "ma20": 163.65,
+      "ma60": 154.67,
+      "ma240": 140.91,
+      "bb_upper": 167.49,
+      "bb_mid": 163.65,
+      "bb_lower": 159.81,
+      "vol_ratio": 0.7,
+      "price_5d": [
+        {
+          "date": "2026-12-02",
+          "close": 161.0
+        },
+        {
+          "date": "2026-12-03",
+          "close": 159.5
+        },
+        {
+          "date": "2026-12-04",
+          "close": 161.0
+        },
+        {
+          "date": "2026-12-07",
+          "close": 166.0
+        },
+        {
+          "date": "2026-12-08",
+          "close": 164.5
+        }
+      ],
+      "pe": 30.18,
+      "pb": 3.37,
+      "div_yield": 3.16,
+      "gross_margin": 38.29,
+      "pretax_margin": 23.0,
+      "rev_yoy": 11.13,
+      "fund_axes": {
+        "yield": 6,
+        "pe": 2,
+        "pb": 4,
+        "gross": 6,
+        "pretax": 10,
         "rev": 6
       },
       "fund_score": 34,
       "fund_completeness": 100,
       "fund_eval": "watch",
-      "close": 67.0,
-      "spread": -6.6,
-      "spread_pct": "-8.97%"
+      "close": 164.5,
+      "spread": -1.5,
+      "spread_pct": "-0.9%"
     },
     {
-      "code": "6213",
-      "foreign": 2218.4,
-      "trust": 2251.0,
-      "dealer": -551.1,
-      "total": 3918.3,
-      "inst_text": "外資+2218.4張，投信+2251.0張，自營-551.1張，合計+3918.3張",
-      "foreign_5d": -1460.2,
-      "trust_5d": 4189.0,
-      "dealer_5d": -416.1,
-      "total_5d": 2312.7,
-      "margin_balance": 18168,
-      "margin_change_pct": -15.97,
-      "short_balance": 397,
-      "short_change_pct": -41.36,
-      "sbl_balance": 25488,
-      "sbl_change_1d": 223,
-      "sbl_use_rate": 11436.35,
-      "sbl_change_5d": 1039,
-      "rsi": 51.0,
-      "macd": -18.188,
-      "macd_signal": -41.426,
-      "macd_hist": 23.238,
-      "k": 77.1,
-      "d": 75.6,
-      "ma20": 472.15,
-      "ma60": 592.85,
-      "ma240": 334.35,
-      "bb_upper": 607.14,
-      "bb_mid": 472.15,
-      "bb_lower": 337.16,
-      "vol_ratio": 1.19,
+      "code": "6770",
+      "foreign": 5279.6,
+      "trust": 7.0,
+      "dealer": 1124.7,
+      "total": 6411.3,
+      "inst_text": "外資+5279.6張，投信+7.0張，自營+1124.7張，合計+6411.3張",
+      "foreign_5d": -5267.6,
+      "trust_5d": -654.1,
+      "dealer_5d": -597.9,
+      "total_5d": -6519.6,
+      "margin_balance": 100658,
+      "margin_change_pct": 0.23,
+      "short_balance": 1612,
+      "short_change_pct": 25.16,
+      "sbl_balance": 278977,
+      "sbl_change_1d": -1386,
+      "sbl_use_rate": 30772.65,
+      "sbl_change_5d": 1413,
+      "rsi": 44.4,
+      "macd": -2.473,
+      "macd_signal": -3.098,
+      "macd_hist": 0.624,
+      "k": 42.9,
+      "d": 53.4,
+      "ma20": 52.17,
+      "ma60": 63.13,
+      "ma240": 62.74,
+      "bb_upper": 58.79,
+      "bb_mid": 52.17,
+      "bb_lower": 45.56,
+      "vol_ratio": 0.62,
       "price_5d": [
         {
-          "date": "2026-12-01",
-          "close": 479.0
-        },
-        {
           "date": "2026-12-02",
-          "close": 516.0
+          "close": 52.8
         },
         {
           "date": "2026-12-03",
-          "close": 567.0
+          "close": 54.8
         },
         {
           "date": "2026-12-04",
-          "close": 586.0
+          "close": 52.9
         },
         {
           "date": "2026-12-07",
-          "close": 528.0
+          "close": 49.55
+        },
+        {
+          "date": "2026-12-08",
+          "close": 51.2
         }
       ],
-      "pe": 37.8,
-      "pb": 7.41,
-      "div_yield": 0.57,
-      "gross_margin": 34.33,
-      "pretax_margin": 27.77,
-      "rev_yoy": 62.78,
+      "pe": 10.34,
+      "pb": 1.8,
+      "div_yield": 0.0,
+      "gross_margin": 47.55,
+      "pretax_margin": 38.14,
+      "rev_yoy": 56.98,
       "fund_axes": {
         "yield": 4,
-        "pe": 2,
-        "pb": 2,
-        "gross": 6,
+        "pe": 8,
+        "pb": 8,
+        "gross": 8,
         "pretax": 10,
         "rev": 10
       },
-      "fund_score": 34,
+      "fund_score": 48,
       "fund_completeness": 100,
-      "fund_eval": "watch",
-      "close": 528.0,
-      "spread": -58.0,
-      "spread_pct": "-9.9%"
-    },
-    {
-      "code": "3715",
-      "foreign": 2272.9,
-      "trust": 0.0,
-      "dealer": -102.3,
-      "total": 2170.6,
-      "inst_text": "外資+2272.9張，投信+0.0張，自營-102.3張，合計+2170.6張",
-      "foreign_5d": 13658.2,
-      "trust_5d": 0.0,
-      "dealer_5d": 39.5,
-      "total_5d": 13697.7,
-      "margin_balance": 32060,
-      "margin_change_pct": -10.15,
-      "short_balance": 913,
-      "short_change_pct": -16.47,
-      "sbl_balance": 26892,
-      "sbl_change_1d": 0,
-      "sbl_use_rate": 14578.8,
-      "sbl_change_5d": 56,
-      "rsi": 52.4,
-      "macd": 8.579,
-      "macd_signal": 6.336,
-      "macd_hist": 2.243,
-      "k": 64.6,
-      "d": 74.8,
-      "ma20": 140.6,
-      "ma60": 130.87,
-      "ma240": 145.08,
-      "bb_upper": 171.05,
-      "bb_mid": 140.6,
-      "bb_lower": 110.15,
-      "vol_ratio": 0.68,
-      "price_5d": [
-        {
-          "date": "2026-12-01",
-          "close": 164.5
-        },
-        {
-          "date": "2026-12-02",
-          "close": 162.0
-        },
-        {
-          "date": "2026-12-03",
-          "close": 172.0
-        },
-        {
-          "date": "2026-12-04",
-          "close": 160.0
-        },
-        {
-          "date": "2026-12-07",
-          "close": 145.5
-        }
-      ],
-      "pe": 0.0,
-      "pb": 3.93,
-      "div_yield": 0.74,
-      "gross_margin": 22.23,
-      "pretax_margin": 3.15,
-      "rev_yoy": 65.44,
-      "fund_axes": {
-        "yield": 4,
-        "pe": null,
-        "pb": 4,
-        "gross": 4,
-        "pretax": 2,
-        "rev": 10
-      },
-      "fund_score": 29,
-      "fund_completeness": 83,
-      "fund_eval": "watch",
-      "close": 145.5,
-      "spread": -14.5,
-      "spread_pct": "-9.06%"
+      "fund_eval": "strong",
+      "close": 51.2,
+      "spread": 1.65,
+      "spread_pct": "+3.33%"
     }
   ]
 }
