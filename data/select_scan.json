@@ -1,497 +1,497 @@
 {
-  "report_date": "2026-12-21",
-  "prev": "2026-12-18",
+  "report_date": "2026-12-22",
+  "prev": "2026-12-21",
   "gate": "有明確族群成團",
-  "formed_count": 10,
+  "formed_count": 13,
   "groups": [
     {
-      "sector": "電子工業",
-      "net_lots": 58569,
-      "trust_lots": 106471,
-      "buy_n": 139,
-      "sell_n": 60,
-      "breadth": 70,
+      "sector": "半導體業",
+      "net_lots": 77315,
+      "trust_lots": 35734,
+      "buy_n": 67,
+      "sell_n": 7,
+      "breadth": 91,
       "formed": true,
       "leaders": [
         {
-          "code": "6285",
-          "name": "啟碁",
-          "total_lots": 12540,
-          "trust_lots": 5834
+          "code": "6770",
+          "name": "力積電",
+          "total_lots": 14713,
+          "trust_lots": 46
         },
         {
-          "code": "3231",
-          "name": "緯創",
-          "total_lots": 10951,
-          "trust_lots": 8808
+          "code": "2303",
+          "name": "聯電",
+          "total_lots": 13597,
+          "trust_lots": 27729
         },
         {
-          "code": "2324",
-          "name": "仁寶",
-          "total_lots": 6594,
-          "trust_lots": -3244
+          "code": "2330",
+          "name": "台積電",
+          "total_lots": 8944,
+          "trust_lots": 583
         },
         {
-          "code": "2352",
-          "name": "佳世達",
-          "total_lots": 5918,
-          "trust_lots": -22
+          "code": "2344",
+          "name": "華邦電",
+          "total_lots": 8865,
+          "trust_lots": -108
         },
         {
-          "code": "3036",
-          "name": "文曄",
-          "total_lots": 5065,
-          "trust_lots": 15730
+          "code": "2451",
+          "name": "創見",
+          "total_lots": 6192,
+          "trust_lots": 7025
         }
       ]
     },
     {
-      "sector": "其他電子業",
-      "net_lots": 20500,
-      "trust_lots": 10430,
-      "buy_n": 25,
-      "sell_n": 12,
-      "breadth": 68,
+      "sector": "建材營造",
+      "net_lots": 41452,
+      "trust_lots": 8782,
+      "buy_n": 37,
+      "sell_n": 13,
+      "breadth": 74,
       "formed": true,
       "leaders": [
         {
-          "code": "2317",
-          "name": "鴻海",
-          "total_lots": 16522,
-          "trust_lots": 13272
-        },
-        {
-          "code": "2464",
-          "name": "盟立",
-          "total_lots": 5777,
-          "trust_lots": 410
-        },
-        {
-          "code": "2360",
-          "name": "致茂",
-          "total_lots": 553,
-          "trust_lots": -187
-        },
-        {
-          "code": "2461",
-          "name": "光群雷",
-          "total_lots": 196,
+          "code": "2535",
+          "name": "達欣工",
+          "total_lots": 35586,
           "trust_lots": 0
         },
         {
-          "code": "3665",
-          "name": "貿聯-KY",
-          "total_lots": 184,
-          "trust_lots": -29
+          "code": "2548",
+          "name": "華固",
+          "total_lots": 2257,
+          "trust_lots": 3930
+        },
+        {
+          "code": "2501",
+          "name": "國建",
+          "total_lots": 2248,
+          "trust_lots": 4226
+        },
+        {
+          "code": "3703",
+          "name": "欣陸",
+          "total_lots": 744,
+          "trust_lots": 0
+        },
+        {
+          "code": "2540",
+          "name": "愛山林",
+          "total_lots": 735,
+          "trust_lots": 0
         }
       ]
     },
     {
       "sector": "通信網路業",
-      "net_lots": 18311,
-      "trust_lots": -7492,
-      "buy_n": 25,
+      "net_lots": 38407,
+      "trust_lots": 195,
+      "buy_n": 26,
       "sell_n": 6,
       "breadth": 81,
       "formed": true,
       "leaders": [
         {
-          "code": "3045",
-          "name": "台灣大",
-          "total_lots": 6679,
-          "trust_lots": -4087
-        },
-        {
-          "code": "5388",
-          "name": "中磊",
-          "total_lots": 4392,
-          "trust_lots": 211
+          "code": "6285",
+          "name": "啟碁",
+          "total_lots": 14972,
+          "trust_lots": 5479
         },
         {
           "code": "2412",
           "name": "中華電",
-          "total_lots": 2095,
-          "trust_lots": -320
+          "total_lots": 7599,
+          "trust_lots": 432
+        },
+        {
+          "code": "3045",
+          "name": "台灣大",
+          "total_lots": 5131,
+          "trust_lots": -3258
         },
         {
           "code": "3704",
           "name": "合勤控",
-          "total_lots": 2031,
-          "trust_lots": 2
+          "total_lots": 3047,
+          "trust_lots": 0
         },
         {
-          "code": "4906",
-          "name": "正文",
-          "total_lots": 1408,
-          "trust_lots": 2
+          "code": "3596",
+          "name": "智易",
+          "total_lots": 2072,
+          "trust_lots": 770
         }
       ]
     },
     {
-      "sector": "電機機械",
-      "net_lots": 12464,
-      "trust_lots": 513,
-      "buy_n": 33,
-      "sell_n": 15,
-      "breadth": 69,
+      "sector": "航運業",
+      "net_lots": 31490,
+      "trust_lots": -22360,
+      "buy_n": 18,
+      "sell_n": 7,
+      "breadth": 72,
       "formed": true,
       "leaders": [
         {
-          "code": "4540",
-          "name": "全球傳動",
+          "code": "2618",
+          "name": "長榮航",
+          "total_lots": 8246,
+          "trust_lots": -24333
+        },
+        {
+          "code": "2610",
+          "name": "華航",
+          "total_lots": 6299,
+          "trust_lots": 3013
+        },
+        {
+          "code": "2609",
+          "name": "陽明",
+          "total_lots": 5089,
+          "trust_lots": 2165
+        },
+        {
+          "code": "2615",
+          "name": "萬海",
+          "total_lots": 3531,
+          "trust_lots": 67
+        },
+        {
+          "code": "2634",
+          "name": "漢翔",
           "total_lots": 3358,
-          "trust_lots": 0
-        },
-        {
-          "code": "2049",
-          "name": "上銀",
-          "total_lots": 2173,
-          "trust_lots": 675
-        },
-        {
-          "code": "4576",
-          "name": "大銀微系統",
-          "total_lots": 2152,
           "trust_lots": 3
-        },
-        {
-          "code": "2371",
-          "name": "大同",
-          "total_lots": 1568,
-          "trust_lots": -26
-        },
-        {
-          "code": "1504",
-          "name": "東元",
-          "total_lots": 1225,
-          "trust_lots": -31
-        }
-      ]
-    },
-    {
-      "sector": "鋼鐵工業",
-      "net_lots": 11730,
-      "trust_lots": 2822,
-      "buy_n": 25,
-      "sell_n": 6,
-      "breadth": 81,
-      "formed": true,
-      "leaders": [
-        {
-          "code": "2002",
-          "name": "中鋼",
-          "total_lots": 11070,
-          "trust_lots": 5496
-        },
-        {
-          "code": "2006",
-          "name": "東和鋼鐵",
-          "total_lots": 553,
-          "trust_lots": 313
-        },
-        {
-          "code": "2010",
-          "name": "春源",
-          "total_lots": 447,
-          "trust_lots": 0
-        },
-        {
-          "code": "2014",
-          "name": "中鴻",
-          "total_lots": 215,
-          "trust_lots": 14
-        },
-        {
-          "code": "2020",
-          "name": "美亞",
-          "total_lots": 192,
-          "trust_lots": 0
-        }
-      ]
-    },
-    {
-      "sector": "水泥工業",
-      "net_lots": 7688,
-      "trust_lots": 2278,
-      "buy_n": 5,
-      "sell_n": 2,
-      "breadth": 71,
-      "formed": true,
-      "leaders": [
-        {
-          "code": "1101",
-          "name": "台泥",
-          "total_lots": 5641,
-          "trust_lots": 3279
-        },
-        {
-          "code": "1102",
-          "name": "亞泥",
-          "total_lots": 1924,
-          "trust_lots": -1001
-        },
-        {
-          "code": "1103",
-          "name": "嘉泥",
-          "total_lots": 123,
-          "trust_lots": 0
-        },
-        {
-          "code": "1110",
-          "name": "東泥",
-          "total_lots": 29,
-          "trust_lots": 0
-        },
-        {
-          "code": "1108",
-          "name": "幸福",
-          "total_lots": 25,
-          "trust_lots": 0
-        }
-      ]
-    },
-    {
-      "sector": "紡織纖維",
-      "net_lots": 6891,
-      "trust_lots": -6638,
-      "buy_n": 31,
-      "sell_n": 14,
-      "breadth": 69,
-      "formed": true,
-      "leaders": [
-        {
-          "code": "1402",
-          "name": "遠東新",
-          "total_lots": 4710,
-          "trust_lots": -7824
-        },
-        {
-          "code": "1409",
-          "name": "新纖",
-          "total_lots": 1343,
-          "trust_lots": 1
-        },
-        {
-          "code": "1477",
-          "name": "聚陽",
-          "total_lots": 402,
-          "trust_lots": 1038
-        },
-        {
-          "code": "1440",
-          "name": "南紡",
-          "total_lots": 271,
-          "trust_lots": 24
-        },
-        {
-          "code": "1476",
-          "name": "儒鴻",
-          "total_lots": 154,
-          "trust_lots": 122
-        }
-      ]
-    },
-    {
-      "sector": "其他",
-      "net_lots": 5425,
-      "trust_lots": 1509,
-      "buy_n": 57,
-      "sell_n": 20,
-      "breadth": 74,
-      "formed": true,
-      "leaders": [
-        {
-          "code": "9939",
-          "name": "宏全",
-          "total_lots": 1948,
-          "trust_lots": 202
-        },
-        {
-          "code": "5871",
-          "name": "中租-KY",
-          "total_lots": 1130,
-          "trust_lots": 1264
-        },
-        {
-          "code": "9945",
-          "name": "潤泰新",
-          "total_lots": 807,
-          "trust_lots": 7
-        },
-        {
-          "code": "9938",
-          "name": "百和",
-          "total_lots": 585,
-          "trust_lots": 0
-        },
-        {
-          "code": "9910",
-          "name": "豐泰",
-          "total_lots": 575,
-          "trust_lots": -2
         }
       ]
     },
     {
       "sector": "光電業",
-      "net_lots": 5397,
-      "trust_lots": -476,
-      "buy_n": 39,
+      "net_lots": 23058,
+      "trust_lots": -7,
+      "buy_n": 38,
       "sell_n": 17,
-      "breadth": 70,
+      "breadth": 69,
       "formed": true,
       "leaders": [
         {
           "code": "3481",
           "name": "群創",
-          "total_lots": 4204,
-          "trust_lots": -85
+          "total_lots": 21080,
+          "trust_lots": 57
         },
         {
           "code": "6116",
           "name": "彩晶",
-          "total_lots": 3184,
-          "trust_lots": 18
-        },
-        {
-          "code": "4960",
-          "name": "誠美材",
-          "total_lots": 1071,
+          "total_lots": 4641,
           "trust_lots": 0
         },
         {
-          "code": "3049",
-          "name": "精金",
-          "total_lots": 1051,
+          "code": "6443",
+          "name": "元晶",
+          "total_lots": 2807,
+          "trust_lots": 0
+        },
+        {
+          "code": "3673",
+          "name": "TPK-KY",
+          "total_lots": 1867,
           "trust_lots": 0
         },
         {
           "code": "2489",
           "name": "瑞軒",
-          "total_lots": 975,
-          "trust_lots": 1
+          "total_lots": 1391,
+          "trust_lots": 0
         }
       ]
     },
     {
-      "sector": "創新版股票",
-      "net_lots": 4248,
-      "trust_lots": -219,
-      "buy_n": 8,
-      "sell_n": 7,
-      "breadth": 53,
-      "formed": false,
+      "sector": "電子工業",
+      "net_lots": 19065,
+      "trust_lots": 39657,
+      "buy_n": 131,
+      "sell_n": 79,
+      "breadth": 62,
+      "formed": true,
       "leaders": [
         {
-          "code": "6949",
-          "name": "沛爾生醫-創",
-          "total_lots": 4316,
-          "trust_lots": -219
+          "code": "2324",
+          "name": "仁寶",
+          "total_lots": 6165,
+          "trust_lots": -1984
         },
         {
-          "code": "2258",
-          "name": "鴻華先進-創",
-          "total_lots": 253,
-          "trust_lots": 0
+          "code": "3706",
+          "name": "神達",
+          "total_lots": 4993,
+          "trust_lots": 14527
         },
         {
-          "code": "6854",
-          "name": "錼創科技-KY創",
-          "total_lots": 86,
-          "trust_lots": 0
+          "code": "2353",
+          "name": "宏碁",
+          "total_lots": 4529,
+          "trust_lots": -601
         },
         {
-          "code": "6794",
-          "name": "向榮生技",
-          "total_lots": 15,
-          "trust_lots": 0
+          "code": "3005",
+          "name": "神基",
+          "total_lots": 3470,
+          "trust_lots": 2323
         },
         {
-          "code": "6645",
-          "name": "金萬林-創",
-          "total_lots": 6,
-          "trust_lots": 0
+          "code": "2327",
+          "name": "國巨*",
+          "total_lots": 3085,
+          "trust_lots": -138
         }
       ]
     },
     {
-      "sector": "化學生技醫療",
-      "net_lots": 3610,
-      "trust_lots": 235,
-      "buy_n": 34,
-      "sell_n": 17,
+      "sector": "其他電子業",
+      "net_lots": 9925,
+      "trust_lots": 8242,
+      "buy_n": 24,
+      "sell_n": 13,
+      "breadth": 65,
+      "formed": true,
+      "leaders": [
+        {
+          "code": "2317",
+          "name": "鴻海",
+          "total_lots": 8424,
+          "trust_lots": 10793
+        },
+        {
+          "code": "2354",
+          "name": "鴻準",
+          "total_lots": 1698,
+          "trust_lots": 4
+        },
+        {
+          "code": "2359",
+          "name": "所羅門",
+          "total_lots": 534,
+          "trust_lots": 0
+        },
+        {
+          "code": "2360",
+          "name": "致茂",
+          "total_lots": 358,
+          "trust_lots": 127
+        },
+        {
+          "code": "2464",
+          "name": "盟立",
+          "total_lots": 319,
+          "trust_lots": 628
+        }
+      ]
+    },
+    {
+      "sector": "塑膠工業",
+      "net_lots": 8851,
+      "trust_lots": -15120,
+      "buy_n": 14,
+      "sell_n": 7,
       "breadth": 67,
       "formed": true,
       "leaders": [
         {
-          "code": "6919",
-          "name": "康霈*",
-          "total_lots": 1694,
-          "trust_lots": 18
+          "code": "1303",
+          "name": "南亞",
+          "total_lots": 6565,
+          "trust_lots": -28485
         },
         {
-          "code": "1718",
-          "name": "中纖",
-          "total_lots": 1040,
+          "code": "1326",
+          "name": "台化",
+          "total_lots": 1398,
           "trust_lots": 0
         },
         {
-          "code": "1795",
-          "name": "美時",
-          "total_lots": 442,
-          "trust_lots": 223
-        },
-        {
-          "code": "1733",
-          "name": "五鼎",
-          "total_lots": 125,
+          "code": "1314",
+          "name": "中石化",
+          "total_lots": 980,
           "trust_lots": 0
         },
         {
-          "code": "4164",
-          "name": "承業醫",
-          "total_lots": 123,
+          "code": "1313",
+          "name": "聯成",
+          "total_lots": 343,
+          "trust_lots": 0
+        },
+        {
+          "code": "1310",
+          "name": "台苯",
+          "total_lots": 232,
+          "trust_lots": 0
+        }
+      ]
+    },
+    {
+      "sector": "電腦及週邊設備業",
+      "net_lots": 8719,
+      "trust_lots": 16889,
+      "buy_n": 12,
+      "sell_n": 2,
+      "breadth": 86,
+      "formed": true,
+      "leaders": [
+        {
+          "code": "2352",
+          "name": "佳世達",
+          "total_lots": 3887,
+          "trust_lots": 3
+        },
+        {
+          "code": "2382",
+          "name": "廣達",
+          "total_lots": 2266,
+          "trust_lots": 15910
+        },
+        {
+          "code": "6166",
+          "name": "凌華",
+          "total_lots": 1882,
+          "trust_lots": 0
+        },
+        {
+          "code": "6206",
+          "name": "飛捷",
+          "total_lots": 775,
+          "trust_lots": 0
+        },
+        {
+          "code": "3060",
+          "name": "銘異",
+          "total_lots": 31,
           "trust_lots": 0
         }
       ]
     },
     {
       "sector": "油電燃氣業",
-      "net_lots": 2067,
-      "trust_lots": 31892,
-      "buy_n": 8,
-      "sell_n": 1,
-      "breadth": 89,
-      "formed": false,
+      "net_lots": 7486,
+      "trust_lots": 28484,
+      "buy_n": 9,
+      "sell_n": 0,
+      "breadth": 100,
+      "formed": true,
       "leaders": [
-        {
-          "code": "8926",
-          "name": "台汽電",
-          "total_lots": 1856,
-          "trust_lots": 4594
-        },
         {
           "code": "6505",
           "name": "台塑化",
-          "total_lots": 145,
-          "trust_lots": 27298
+          "total_lots": 5987,
+          "trust_lots": 25505
+        },
+        {
+          "code": "8926",
+          "name": "台汽電",
+          "total_lots": 1377,
+          "trust_lots": 2979
         },
         {
           "code": "9908",
           "name": "大台北",
-          "total_lots": 40,
+          "total_lots": 46,
           "trust_lots": 0
         },
         {
           "code": "8908",
           "name": "欣雄",
-          "total_lots": 14,
+          "total_lots": 31,
           "trust_lots": 0
         },
         {
-          "code": "9931",
-          "name": "欣高",
-          "total_lots": 5,
+          "code": "9926",
+          "name": "新海",
+          "total_lots": 12,
+          "trust_lots": 0
+        }
+      ]
+    },
+    {
+      "sector": "其他",
+      "net_lots": 3924,
+      "trust_lots": 2340,
+      "buy_n": 57,
+      "sell_n": 22,
+      "breadth": 72,
+      "formed": true,
+      "leaders": [
+        {
+          "code": "9945",
+          "name": "潤泰新",
+          "total_lots": 1878,
+          "trust_lots": 0
+        },
+        {
+          "code": "9921",
+          "name": "巨大",
+          "total_lots": 1361,
+          "trust_lots": 0
+        },
+        {
+          "code": "9933",
+          "name": "中鼎",
+          "total_lots": 930,
+          "trust_lots": 0
+        },
+        {
+          "code": "9939",
+          "name": "宏全",
+          "total_lots": 462,
+          "trust_lots": 175
+        },
+        {
+          "code": "9941",
+          "name": "裕融",
+          "total_lots": 240,
+          "trust_lots": 100
+        }
+      ]
+    },
+    {
+      "sector": "食品工業",
+      "net_lots": 3820,
+      "trust_lots": 173,
+      "buy_n": 19,
+      "sell_n": 4,
+      "breadth": 83,
+      "formed": true,
+      "leaders": [
+        {
+          "code": "1216",
+          "name": "統一",
+          "total_lots": 1677,
+          "trust_lots": -4793
+        },
+        {
+          "code": "1229",
+          "name": "聯華",
+          "total_lots": 1506,
+          "trust_lots": 4492
+        },
+        {
+          "code": "1217",
+          "name": "愛之味",
+          "total_lots": 268,
+          "trust_lots": 0
+        },
+        {
+          "code": "1232",
+          "name": "大統益",
+          "total_lots": 209,
+          "trust_lots": 354
+        },
+        {
+          "code": "7780",
+          "name": "大研生醫",
+          "total_lots": 178,
           "trust_lots": 0
         }
       ]
@@ -499,429 +499,429 @@
   ],
   "top_stocks": [
     {
-      "code": "2317",
-      "name": "鴻海",
-      "sector": "其他電子業",
-      "total_lots": 16522,
-      "trust_lots": 13272,
-      "foreign_lots": 2892,
-      "price": 222.5,
-      "near_high_pct": 29.1,
-      "new52": false,
-      "new20": false,
-      "above_ma60": false,
-      "chg5": 8.0,
-      "chg20": 6.0
-    },
-    {
-      "code": "6285",
-      "name": "啟碁",
-      "sector": "電子工業",
-      "total_lots": 12540,
-      "trust_lots": 5834,
-      "foreign_lots": 6523,
-      "price": 252.0,
-      "near_high_pct": 25.1,
-      "new52": false,
-      "new20": false,
-      "above_ma60": true,
-      "chg5": 27.3,
-      "chg20": 46.5
-    },
-    {
-      "code": "2002",
-      "name": "中鋼",
-      "sector": "鋼鐵工業",
-      "total_lots": 11070,
-      "trust_lots": 5496,
-      "foreign_lots": 4283,
-      "price": 17.5,
-      "near_high_pct": 19.0,
-      "new52": false,
-      "new20": false,
-      "above_ma60": false,
-      "chg5": 2.3,
-      "chg20": 2.3
-    },
-    {
-      "code": "3231",
-      "name": "緯創",
-      "sector": "電子工業",
-      "total_lots": 10951,
-      "trust_lots": 8808,
-      "foreign_lots": 2019,
-      "price": 148.5,
-      "near_high_pct": 27.9,
-      "new52": false,
-      "new20": false,
-      "above_ma60": false,
-      "chg5": -0.3,
-      "chg20": 1.0
-    },
-    {
-      "code": "2883",
-      "name": "凱基金",
-      "sector": "金融保險",
-      "total_lots": 10163,
-      "trust_lots": -14454,
-      "foreign_lots": 22755,
-      "price": 28.05,
-      "near_high_pct": 31.2,
-      "new52": false,
-      "new20": false,
-      "above_ma60": false,
-      "chg5": -0.5,
-      "chg20": -6.2
-    },
-    {
-      "code": "3045",
-      "name": "台灣大",
-      "sector": "通信網路業",
-      "total_lots": 6679,
-      "trust_lots": -4087,
-      "foreign_lots": 10300,
-      "price": 128.5,
-      "near_high_pct": 5.9,
-      "new52": false,
-      "new20": false,
-      "above_ma60": true,
-      "chg5": 0.4,
-      "chg20": 4.5
-    },
-    {
-      "code": "2324",
-      "name": "仁寶",
-      "sector": "電子工業",
-      "total_lots": 6594,
-      "trust_lots": -3244,
-      "foreign_lots": 9480,
-      "price": 25.1,
-      "near_high_pct": 47.4,
-      "new52": false,
-      "new20": false,
-      "above_ma60": false,
-      "chg5": 3.7,
-      "chg20": -0.6
-    },
-    {
-      "code": "2352",
-      "name": "佳世達",
-      "sector": "電子工業",
-      "total_lots": 5918,
-      "trust_lots": -22,
-      "foreign_lots": 5661,
-      "price": 27.2,
-      "near_high_pct": 25.1,
-      "new52": false,
-      "new20": true,
-      "above_ma60": false,
-      "chg5": 6.5,
-      "chg20": 15.3
-    },
-    {
-      "code": "2464",
-      "name": "盟立",
-      "sector": "其他電子業",
-      "total_lots": 5777,
-      "trust_lots": 410,
-      "foreign_lots": 5060,
-      "price": 198.5,
-      "near_high_pct": 11.4,
+      "code": "2535",
+      "name": "達欣工",
+      "sector": "建材營造",
+      "total_lots": 35586,
+      "trust_lots": 0,
+      "foreign_lots": 35587,
+      "price": 90.6,
+      "near_high_pct": 8.1,
       "new52": false,
       "new20": true,
       "above_ma60": true,
-      "chg5": 19.2,
-      "chg20": 68.9
-    },
-    {
-      "code": "1101",
-      "name": "台泥",
-      "sector": "水泥工業",
-      "total_lots": 5641,
-      "trust_lots": 3279,
-      "foreign_lots": 3936,
-      "price": 23.6,
-      "near_high_pct": 18.1,
-      "new52": false,
-      "new20": false,
-      "above_ma60": false,
-      "chg5": 0.4,
-      "chg20": -3.1
-    },
-    {
-      "code": "3036",
-      "name": "文曄",
-      "sector": "電子工業",
-      "total_lots": 5065,
-      "trust_lots": 15730,
-      "foreign_lots": -10333,
-      "price": 194.0,
-      "near_high_pct": 37.0,
-      "new52": false,
-      "new20": true,
-      "above_ma60": true,
-      "chg5": 18.3,
-      "chg20": 19.4
-    },
-    {
-      "code": "1402",
-      "name": "遠東新",
-      "sector": "紡織纖維",
-      "total_lots": 4710,
-      "trust_lots": -7824,
-      "foreign_lots": 12095,
-      "price": 26.05,
-      "near_high_pct": 17.7,
-      "new52": false,
-      "new20": false,
-      "above_ma60": false,
-      "chg5": 3.4,
-      "chg20": 1.8
-    },
-    {
-      "code": "2330",
-      "name": "台積電",
-      "sector": "半導體業",
-      "total_lots": 4573,
-      "trust_lots": -2789,
-      "foreign_lots": 6480,
-      "price": 2125.0,
-      "near_high_pct": 18.0,
-      "new52": false,
-      "new20": false,
-      "above_ma60": false,
-      "chg5": 5.7,
-      "chg20": 6.2
-    },
-    {
-      "code": "5388",
-      "name": "中磊",
-      "sector": "通信網路業",
-      "total_lots": 4392,
-      "trust_lots": 211,
-      "foreign_lots": 3514,
-      "price": 77.1,
-      "near_high_pct": 18.8,
-      "new52": false,
-      "new20": true,
-      "above_ma60": true,
-      "chg5": 11.4,
-      "chg20": 14.4
-    },
-    {
-      "code": "5880",
-      "name": "合庫金",
-      "sector": "金融保險",
-      "total_lots": 4329,
-      "trust_lots": -1920,
-      "foreign_lots": 5370,
-      "price": 24.9,
-      "near_high_pct": 15.6,
-      "new52": false,
-      "new20": false,
-      "above_ma60": false,
-      "chg5": -2.2,
-      "chg20": -5.7
-    },
-    {
-      "code": "6949",
-      "name": "沛爾生醫-創",
-      "sector": "創新版股票",
-      "total_lots": 4316,
-      "trust_lots": -219,
-      "foreign_lots": 4814
-    },
-    {
-      "code": "2887",
-      "name": "台新新光金",
-      "sector": "金融保險",
-      "total_lots": 4237,
-      "trust_lots": -23393,
-      "foreign_lots": 28854
+      "chg5": 8.6,
+      "chg20": 9.2
     },
     {
       "code": "3481",
       "name": "群創",
       "sector": "光電業",
-      "total_lots": 4204,
-      "trust_lots": -85,
-      "foreign_lots": 2874
+      "total_lots": 21080,
+      "trust_lots": 57,
+      "foreign_lots": 17735,
+      "price": 32.45,
+      "near_high_pct": 55.3,
+      "new52": false,
+      "new20": false,
+      "above_ma60": false,
+      "chg5": 9.4,
+      "chg20": 7.3
     },
     {
-      "code": "2382",
-      "name": "廣達",
-      "sector": "電子工業",
-      "total_lots": 3694,
-      "trust_lots": 23236,
-      "foreign_lots": -19456
+      "code": "6285",
+      "name": "啟碁",
+      "sector": "通信網路業",
+      "total_lots": 14972,
+      "trust_lots": 5479,
+      "foreign_lots": 8679,
+      "price": 277.0,
+      "near_high_pct": 17.7,
+      "new52": false,
+      "new20": true,
+      "above_ma60": true,
+      "chg5": 35.5,
+      "chg20": 56.5
     },
     {
-      "code": "1326",
-      "name": "台化",
-      "sector": "塑膠工業",
-      "total_lots": 3478,
-      "trust_lots": -263,
-      "foreign_lots": 3703
+      "code": "6770",
+      "name": "力積電",
+      "sector": "半導體業",
+      "total_lots": 14713,
+      "trust_lots": 46,
+      "foreign_lots": 12345,
+      "price": 49.15,
+      "near_high_pct": 48.0,
+      "new52": false,
+      "new20": false,
+      "above_ma60": false,
+      "chg5": 6.8,
+      "chg20": 1.3
     },
     {
-      "code": "4540",
-      "name": "全球傳動",
-      "sector": "電機機械",
-      "total_lots": 3358,
-      "trust_lots": 0,
-      "foreign_lots": 3333
+      "code": "2303",
+      "name": "聯電",
+      "sector": "半導體業",
+      "total_lots": 13597,
+      "trust_lots": 27729,
+      "foreign_lots": -15729,
+      "price": 88.6,
+      "near_high_pct": 52.2,
+      "new52": false,
+      "new20": false,
+      "above_ma60": false,
+      "chg5": 7.4,
+      "chg20": 0.3
     },
     {
-      "code": "2609",
-      "name": "陽明",
+      "code": "2330",
+      "name": "台積電",
+      "sector": "半導體業",
+      "total_lots": 8944,
+      "trust_lots": 583,
+      "foreign_lots": 6389,
+      "price": 2195.0,
+      "near_high_pct": 15.3,
+      "new52": false,
+      "new20": false,
+      "above_ma60": false,
+      "chg5": 7.1,
+      "chg20": 8.1
+    },
+    {
+      "code": "2344",
+      "name": "華邦電",
+      "sector": "半導體業",
+      "total_lots": 8865,
+      "trust_lots": -108,
+      "foreign_lots": 5924,
+      "price": 103.5,
+      "near_high_pct": 55.7,
+      "new52": false,
+      "new20": false,
+      "above_ma60": false,
+      "chg5": 7.4,
+      "chg20": 8.4
+    },
+    {
+      "code": "2317",
+      "name": "鴻海",
+      "sector": "其他電子業",
+      "total_lots": 8424,
+      "trust_lots": 10793,
+      "foreign_lots": -3283,
+      "price": 228.0,
+      "near_high_pct": 27.4,
+      "new52": false,
+      "new20": true,
+      "above_ma60": false,
+      "chg5": 9.1,
+      "chg20": 10.7
+    },
+    {
+      "code": "2618",
+      "name": "長榮航",
       "sector": "航運業",
-      "total_lots": 3271,
-      "trust_lots": 1947,
-      "foreign_lots": 1087
+      "total_lots": 8246,
+      "trust_lots": -24333,
+      "foreign_lots": 29114,
+      "price": 47.65,
+      "near_high_pct": 4.6,
+      "new52": false,
+      "new20": false,
+      "above_ma60": true,
+      "chg5": 6.2,
+      "chg20": 7.8
     },
     {
-      "code": "6116",
-      "name": "彩晶",
-      "sector": "光電業",
-      "total_lots": 3184,
-      "trust_lots": 18,
-      "foreign_lots": 2899
-    },
-    {
-      "code": "3702",
-      "name": "大聯大",
-      "sector": "電子工業",
-      "total_lots": 3064,
-      "trust_lots": 18608,
-      "foreign_lots": -15617
-    },
-    {
-      "code": "2356",
-      "name": "英業達",
-      "sector": "電子工業",
-      "total_lots": 2939,
-      "trust_lots": -848,
-      "foreign_lots": 3476
-    },
-    {
-      "code": "3706",
-      "name": "神達",
-      "sector": "電子工業",
-      "total_lots": 2710,
-      "trust_lots": 15511,
-      "foreign_lots": -12386
-    },
-    {
-      "code": "1312",
-      "name": "國喬",
-      "sector": "塑膠工業",
-      "total_lots": 2675,
-      "trust_lots": 0,
-      "foreign_lots": 1948
-    },
-    {
-      "code": "2812",
-      "name": "台中銀",
+      "code": "2882",
+      "name": "國泰金",
       "sector": "金融保險",
-      "total_lots": 2324,
-      "trust_lots": -51,
-      "foreign_lots": 2275
-    },
-    {
-      "code": "2548",
-      "name": "華固",
-      "sector": "建材營造",
-      "total_lots": 2308,
-      "trust_lots": 3941,
-      "foreign_lots": -2112
-    },
-    {
-      "code": "4916",
-      "name": "事欣科",
-      "sector": "電子工業",
-      "total_lots": 2293,
-      "trust_lots": 0,
-      "foreign_lots": 2299
-    },
-    {
-      "code": "2885",
-      "name": "元大金",
-      "sector": "金融保險",
-      "total_lots": 2183,
-      "trust_lots": -475,
-      "foreign_lots": 2094
-    },
-    {
-      "code": "2049",
-      "name": "上銀",
-      "sector": "電機機械",
-      "total_lots": 2173,
-      "trust_lots": 675,
-      "foreign_lots": 804
-    },
-    {
-      "code": "4576",
-      "name": "大銀微系統",
-      "sector": "電機機械",
-      "total_lots": 2152,
-      "trust_lots": 3,
-      "foreign_lots": 2195
-    },
-    {
-      "code": "2884",
-      "name": "玉山金",
-      "sector": "金融保險",
-      "total_lots": 2137,
-      "trust_lots": -16688,
-      "foreign_lots": 17351
+      "total_lots": 7635,
+      "trust_lots": 9016,
+      "foreign_lots": -1891,
+      "price": 96.5,
+      "near_high_pct": 18.2,
+      "new52": false,
+      "new20": false,
+      "above_ma60": false,
+      "chg5": 3.2,
+      "chg20": 1.6
     },
     {
       "code": "2412",
       "name": "中華電",
       "sector": "通信網路業",
-      "total_lots": 2095,
-      "trust_lots": -320,
-      "foreign_lots": 2024
+      "total_lots": 7599,
+      "trust_lots": 432,
+      "foreign_lots": 6924,
+      "price": 172.5,
+      "near_high_pct": 1.1,
+      "new52": false,
+      "new20": false,
+      "above_ma60": true,
+      "chg5": 2.1,
+      "chg20": 4.9
     },
     {
-      "code": "3035",
-      "name": "智原",
+      "code": "1303",
+      "name": "南亞",
+      "sector": "塑膠工業",
+      "total_lots": 6565,
+      "trust_lots": -28485,
+      "foreign_lots": 33138,
+      "price": 201.0,
+      "near_high_pct": 42.7,
+      "new52": false,
+      "new20": false,
+      "above_ma60": false,
+      "chg5": -0.2,
+      "chg20": -11.3
+    },
+    {
+      "code": "2610",
+      "name": "華航",
+      "sector": "航運業",
+      "total_lots": 6299,
+      "trust_lots": 3013,
+      "foreign_lots": 873,
+      "price": 21.9,
+      "near_high_pct": 11.5,
+      "new52": false,
+      "new20": false,
+      "above_ma60": true,
+      "chg5": -1.4,
+      "chg20": 3.8
+    },
+    {
+      "code": "2451",
+      "name": "創見",
       "sector": "半導體業",
-      "total_lots": 2084,
-      "trust_lots": 3,
-      "foreign_lots": 2162
+      "total_lots": 6192,
+      "trust_lots": 7025,
+      "foreign_lots": -900,
+      "price": 280.5,
+      "near_high_pct": 26.8,
+      "new52": false,
+      "new20": true,
+      "above_ma60": true,
+      "chg5": 28.4,
+      "chg20": 20.9
     },
     {
-      "code": "3704",
-      "name": "合勤控",
+      "code": "2324",
+      "name": "仁寶",
+      "sector": "電子工業",
+      "total_lots": 6165,
+      "trust_lots": -1984,
+      "foreign_lots": 6528,
+      "price": 25.9,
+      "near_high_pct": 45.8,
+      "new52": false,
+      "new20": false,
+      "above_ma60": false,
+      "chg5": 7.9,
+      "chg20": 3.2
+    },
+    {
+      "code": "2885",
+      "name": "元大金",
+      "sector": "金融保險",
+      "total_lots": 6034,
+      "trust_lots": 1640,
+      "foreign_lots": 3808
+    },
+    {
+      "code": "6505",
+      "name": "台塑化",
+      "sector": "油電燃氣業",
+      "total_lots": 5987,
+      "trust_lots": 25505,
+      "foreign_lots": -20040
+    },
+    {
+      "code": "3045",
+      "name": "台灣大",
       "sector": "通信網路業",
-      "total_lots": 2031,
-      "trust_lots": 2,
-      "foreign_lots": 2156
+      "total_lots": 5131,
+      "trust_lots": -3258,
+      "foreign_lots": 8144
     },
     {
-      "code": "3029",
-      "name": "零壹",
-      "sector": "資訊服務業",
-      "total_lots": 1995,
-      "trust_lots": -1,
-      "foreign_lots": 2131
+      "code": "2609",
+      "name": "陽明",
+      "sector": "航運業",
+      "total_lots": 5089,
+      "trust_lots": 2165,
+      "foreign_lots": 2228
+    },
+    {
+      "code": "3706",
+      "name": "神達",
+      "sector": "電子工業",
+      "total_lots": 4993,
+      "trust_lots": 14527,
+      "foreign_lots": -9773
+    },
+    {
+      "code": "2049",
+      "name": "上銀",
+      "sector": "電機機械",
+      "total_lots": 4693,
+      "trust_lots": 2735,
+      "foreign_lots": 1599
+    },
+    {
+      "code": "6116",
+      "name": "彩晶",
+      "sector": "光電業",
+      "total_lots": 4641,
+      "trust_lots": 0,
+      "foreign_lots": 4217
+    },
+    {
+      "code": "2353",
+      "name": "宏碁",
+      "sector": "電子工業",
+      "total_lots": 4529,
+      "trust_lots": -601,
+      "foreign_lots": 4584
+    },
+    {
+      "code": "3711",
+      "name": "日月光投控",
+      "sector": "半導體業",
+      "total_lots": 4114,
+      "trust_lots": -3598,
+      "foreign_lots": 7397
+    },
+    {
+      "code": "2408",
+      "name": "南亞科",
+      "sector": "半導體業",
+      "total_lots": 4007,
+      "trust_lots": 7812,
+      "foreign_lots": -5521
+    },
+    {
+      "code": "2352",
+      "name": "佳世達",
+      "sector": "電腦及週邊設備業",
+      "total_lots": 3887,
+      "trust_lots": 3,
+      "foreign_lots": 3762
+    },
+    {
+      "code": "2615",
+      "name": "萬海",
+      "sector": "航運業",
+      "total_lots": 3531,
+      "trust_lots": 67,
+      "foreign_lots": 2569
+    },
+    {
+      "code": "3005",
+      "name": "神基",
+      "sector": "電子工業",
+      "total_lots": 3470,
+      "trust_lots": 2323,
+      "foreign_lots": 977
     },
     {
       "code": "2634",
       "name": "漢翔",
       "sector": "航運業",
-      "total_lots": 1966,
-      "trust_lots": 4,
-      "foreign_lots": 1917
+      "total_lots": 3358,
+      "trust_lots": 3,
+      "foreign_lots": 2945
     },
     {
-      "code": "9939",
-      "name": "宏全",
-      "sector": "其他",
-      "total_lots": 1948,
-      "trust_lots": 202,
-      "foreign_lots": 986
+      "code": "1605",
+      "name": "華新",
+      "sector": "電器電纜",
+      "total_lots": 3200,
+      "trust_lots": 8,
+      "foreign_lots": 2444
+    },
+    {
+      "code": "2327",
+      "name": "國巨*",
+      "sector": "電子工業",
+      "total_lots": 3085,
+      "trust_lots": -138,
+      "foreign_lots": 2947
+    },
+    {
+      "code": "3704",
+      "name": "合勤控",
+      "sector": "通信網路業",
+      "total_lots": 3047,
+      "trust_lots": 0,
+      "foreign_lots": 2905
+    },
+    {
+      "code": "2312",
+      "name": "金寶",
+      "sector": "電子工業",
+      "total_lots": 3010,
+      "trust_lots": 1,
+      "foreign_lots": 2504
+    },
+    {
+      "code": "2603",
+      "name": "長榮",
+      "sector": "航運業",
+      "total_lots": 3004,
+      "trust_lots": -1402,
+      "foreign_lots": 4004
+    },
+    {
+      "code": "6443",
+      "name": "元晶",
+      "sector": "光電業",
+      "total_lots": 2807,
+      "trust_lots": 0,
+      "foreign_lots": 2797
+    },
+    {
+      "code": "2887",
+      "name": "台新新光金",
+      "sector": "金融保險",
+      "total_lots": 2773,
+      "trust_lots": -17410,
+      "foreign_lots": 20613
+    },
+    {
+      "code": "2454",
+      "name": "聯發科",
+      "sector": "半導體業",
+      "total_lots": 2306,
+      "trust_lots": -90,
+      "foreign_lots": 2063
+    },
+    {
+      "code": "2382",
+      "name": "廣達",
+      "sector": "電腦及週邊設備業",
+      "total_lots": 2266,
+      "trust_lots": 15910,
+      "foreign_lots": -13309
+    },
+    {
+      "code": "2548",
+      "name": "華固",
+      "sector": "建材營造",
+      "total_lots": 2257,
+      "trust_lots": 3930,
+      "foreign_lots": -1719
+    },
+    {
+      "code": "2501",
+      "name": "國建",
+      "sector": "建材營造",
+      "total_lots": 2248,
+      "trust_lots": 4226,
+      "foreign_lots": -1995
     }
   ]
 }
