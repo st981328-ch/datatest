@@ -1,57 +1,57 @@
 {
-  "report_date": "2026-12-18",
-  "week_start": "2026-12-14",
-  "week_end": "2026-12-18",
+  "report_date": "2026-12-25",
+  "week_start": "2026-12-21",
+  "week_end": "2026-12-25",
   "taiwan_index": {
     "code": "TAIEX",
-    "close": 38437.38,
-    "ma20w": 44031.05,
-    "deviation_pct": -12.7
+    "close": 38040.02,
+    "ma20w": 43721.76,
+    "deviation_pct": -13.0
   },
   "holdings": [
     {
       "code": "6274",
       "name": "台燿",
-      "close": 576.0,
-      "ma20w": 1230.9,
-      "deviation_pct": -53.2
+      "close": 520.0,
+      "ma20w": 1184.9,
+      "deviation_pct": -56.11
     },
     {
       "code": "2327",
       "name": "國巨",
-      "close": 346.5,
-      "ma20w": 493.62,
-      "deviation_pct": -29.8
+      "close": 323.0,
+      "ma20w": 482.77,
+      "deviation_pct": -33.09
     },
     {
       "code": "2472",
       "name": "立隆電",
-      "close": 138.0,
-      "ma20w": 194.12,
-      "deviation_pct": -28.91
+      "close": 132.5,
+      "ma20w": 189.28,
+      "deviation_pct": -30.0
     }
   ],
   "us_etfs": [
     {
       "code": "SOXX",
-      "close": 143.49,
-      "ma20w": 162.08,
-      "deviation_pct": -11.47
+      "close": 141.76,
+      "ma20w": 160.39,
+      "deviation_pct": -11.62
     },
     {
       "code": "QQQ",
-      "close": 667.39,
-      "ma20w": 697.09,
-      "deviation_pct": -4.26
+      "close": 680.84,
+      "ma20w": 694.39,
+      "deviation_pct": -1.95
     }
   ],
   "chips": {
-    "fg_score": 40.1,
-    "fg_rating": "fear",
-    "fg_date": "2026-12-18",
-    "fg_prev_close": 32.0,
-    "foreign_weekly_net": 326925034,
+    "fg_score": 54.3,
+    "fg_rating": "neutral",
+    "fg_date": "2026-12-24",
+    "fg_prev_close": 48.7,
+    "foreign_weekly_net": 1361297167,
     "trust_weekly_net": 0,
-    "trading_days": 5
+    "trading_days": 4
   }
 }
