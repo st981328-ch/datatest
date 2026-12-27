@@ -1,5 +1,5 @@
 {
-  "report_date": "2026-12-25",
+  "report_date": "2026-12-28",
   "prev_date": "2026-12-24",
   "market": {
     "taiex_proxy_change_pct": "+2.53%",
@@ -9,7 +9,7 @@
   },
   "top_sector": {
     "name": "電腦及週邊設備業",
-    "net_buy_shares": 13552005
+    "net_buy_shares": 20238949
   },
   "momentum": [
     {
@@ -88,6 +88,81 @@
       "spread_pct": "+2.88%"
     },
     {
+      "code": "2382",
+      "foreign": -5460.0,
+      "trust": 13246.2,
+      "dealer": -140.4,
+      "total": 7645.8,
+      "inst_text": "外資-5460.0張，投信+13246.2張，自營-140.4張，合計+7645.8張",
+      "foreign_5d": -58032.8,
+      "trust_5d": 88999.3,
+      "dealer_5d": 280.9,
+      "total_5d": 31247.4,
+      "margin_balance": 11162,
+      "margin_change_pct": -0.47,
+      "short_balance": 619,
+      "short_change_pct": 2.82,
+      "sbl_balance": 74874,
+      "sbl_change_1d": 188,
+      "sbl_use_rate": 49287.85,
+      "sbl_change_5d": 1088,
+      "rsi": 61.7,
+      "macd": 0.845,
+      "macd_signal": -3.731,
+      "macd_hist": 4.577,
+      "k": 89.2,
+      "d": 74.9,
+      "ma20": 273.82,
+      "ma60": 294.69,
+      "ma240": 313.39,
+      "bb_upper": 293.75,
+      "bb_mid": 273.82,
+      "bb_lower": 253.9,
+      "vol_ratio": 0.73,
+      "price_5d": [
+        {
+          "date": "2026-12-18",
+          "close": 281.0
+        },
+        {
+          "date": "2026-12-21",
+          "close": 285.5
+        },
+        {
+          "date": "2026-12-22",
+          "close": 286.5
+        },
+        {
+          "date": "2026-12-23",
+          "close": 289.5
+        },
+        {
+          "date": "2026-12-24",
+          "close": 296.0
+        }
+      ],
+      "pe": 12.08,
+      "pb": 3.53,
+      "div_yield": 5.27,
+      "gross_margin": 4.75,
+      "pretax_margin": 3.13,
+      "rev_yoy": 99.05,
+      "fund_axes": {
+        "yield": 8,
+        "pe": 8,
+        "pb": 4,
+        "gross": 2,
+        "pretax": 2,
+        "rev": 10
+      },
+      "fund_score": 34,
+      "fund_completeness": 100,
+      "fund_eval": "watch",
+      "close": 296.0,
+      "spread": 6.5,
+      "spread_pct": "+2.25%"
+    },
+    {
       "code": "6669",
       "foreign": -1573.9,
       "trust": 3922.6,
@@ -161,81 +236,6 @@
       "close": 1675.0,
       "spread": 130.0,
       "spread_pct": "+8.41%"
-    },
-    {
-      "code": "3005",
-      "foreign": -637.8,
-      "trust": 1972.0,
-      "dealer": 67.8,
-      "total": 1402.0,
-      "inst_text": "外資-637.8張，投信+1972.0張，自營+67.8張，合計+1402.0張",
-      "foreign_5d": -4266.5,
-      "trust_5d": 15332.2,
-      "dealer_5d": 944.0,
-      "total_5d": 12009.7,
-      "margin_balance": 2304,
-      "margin_change_pct": -8.35,
-      "short_balance": 43,
-      "short_change_pct": 2.38,
-      "sbl_balance": 9036,
-      "sbl_change_1d": 32,
-      "sbl_use_rate": 27637.55,
-      "sbl_change_5d": 150,
-      "rsi": 70.4,
-      "macd": 3.864,
-      "macd_signal": 0.904,
-      "macd_hist": 2.96,
-      "k": 89.7,
-      "d": 86.9,
-      "ma20": 106.22,
-      "ma60": 111.56,
-      "ma240": 111.11,
-      "bb_upper": 123.39,
-      "bb_mid": 106.22,
-      "bb_lower": 89.06,
-      "vol_ratio": 0.67,
-      "price_5d": [
-        {
-          "date": "2026-12-18",
-          "close": 110.0
-        },
-        {
-          "date": "2026-12-21",
-          "close": 121.0
-        },
-        {
-          "date": "2026-12-22",
-          "close": 122.0
-        },
-        {
-          "date": "2026-12-23",
-          "close": 123.0
-        },
-        {
-          "date": "2026-12-24",
-          "close": 122.5
-        }
-      ],
-      "pe": 14.64,
-      "pb": 2.83,
-      "div_yield": 5.54,
-      "gross_margin": 29.45,
-      "pretax_margin": 14.91,
-      "rev_yoy": 10.65,
-      "fund_axes": {
-        "yield": 8,
-        "pe": 8,
-        "pb": 6,
-        "gross": 4,
-        "pretax": 6,
-        "rev": 6
-      },
-      "fund_score": 38,
-      "fund_completeness": 100,
-      "fund_eval": "watch",
-      "close": 122.5,
-      "spread": -0.5,
-      "spread_pct": "-0.41%"
     }
   ]
 }
