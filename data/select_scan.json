@@ -1,16 +1,16 @@
 {
-  "report_date": "2026-12-25",
+  "report_date": "2026-12-28",
   "prev": "2026-12-24",
   "gate": "有明確族群成團",
   "formed_count": 3,
   "groups": [
     {
       "sector": "電子工業",
-      "net_lots": 17554,
-      "trust_lots": 52202,
-      "buy_n": 97,
-      "sell_n": 95,
-      "breadth": 51,
+      "net_lots": 7912,
+      "trust_lots": 73298,
+      "buy_n": 95,
+      "sell_n": 109,
+      "breadth": 47,
       "formed": false,
       "leaders": [
         {
@@ -18,6 +18,12 @@
           "name": "神達",
           "total_lots": 9497,
           "trust_lots": 11026
+        },
+        {
+          "code": "2382",
+          "name": "廣達",
+          "total_lots": 7646,
+          "trust_lots": 13246
         },
         {
           "code": "3702",
@@ -32,57 +38,10 @@
           "trust_lots": 11784
         },
         {
-          "code": "8046",
-          "name": "南電",
-          "total_lots": 2191,
-          "trust_lots": -2177
-        },
-        {
           "code": "6669",
           "name": "緯穎",
           "total_lots": 2110,
           "trust_lots": 3923
-        }
-      ]
-    },
-    {
-      "sector": "電腦及週邊設備業",
-      "net_lots": 6948,
-      "trust_lots": 13368,
-      "buy_n": 4,
-      "sell_n": 6,
-      "breadth": 40,
-      "formed": false,
-      "leaders": [
-        {
-          "code": "2382",
-          "name": "廣達",
-          "total_lots": 7646,
-          "trust_lots": 13246
-        },
-        {
-          "code": "2395",
-          "name": "研華",
-          "total_lots": 248,
-          "trust_lots": 122
-        },
-        {
-          "code": "6579",
-          "name": "研揚",
-          "total_lots": 74,
-          "trust_lots": 0
-        },
-        {
-          "code": "2442",
-          "name": "新美齊",
-          "total_lots": 42,
-          "trust_lots": 0
-        },
-        {
-          "code": "6230",
-          "name": "尼得科超眾",
-          "total_lots": 0,
-          "trust_lots": 0
         }
       ]
     },
@@ -165,47 +124,6 @@
           "name": "潤弘",
           "total_lots": 395,
           "trust_lots": 560
-        }
-      ]
-    },
-    {
-      "sector": "通信網路業",
-      "net_lots": 4345,
-      "trust_lots": -4196,
-      "buy_n": 12,
-      "sell_n": 23,
-      "breadth": 34,
-      "formed": false,
-      "leaders": [
-        {
-          "code": "5388",
-          "name": "中磊",
-          "total_lots": 3255,
-          "trust_lots": 230
-        },
-        {
-          "code": "3704",
-          "name": "合勤控",
-          "total_lots": 2598,
-          "trust_lots": 0
-        },
-        {
-          "code": "3045",
-          "name": "台灣大",
-          "total_lots": 2317,
-          "trust_lots": -2994
-        },
-        {
-          "code": "3596",
-          "name": "智易",
-          "total_lots": 1727,
-          "trust_lots": 1050
-        },
-        {
-          "code": "6416",
-          "name": "瑞祺電通",
-          "total_lots": 1061,
-          "trust_lots": 0
         }
       ]
     },
@@ -293,11 +211,11 @@
     },
     {
       "sector": "其他電子業",
-      "net_lots": 2671,
-      "trust_lots": 11800,
-      "buy_n": 20,
-      "sell_n": 18,
-      "breadth": 53,
+      "net_lots": 2772,
+      "trust_lots": 11801,
+      "buy_n": 21,
+      "sell_n": 20,
+      "breadth": 51,
       "formed": false,
       "leaders": [
         {
@@ -329,6 +247,47 @@
           "name": "貿聯-KY",
           "total_lots": 196,
           "trust_lots": -795
+        }
+      ]
+    },
+    {
+      "sector": "通信網路業",
+      "net_lots": 2500,
+      "trust_lots": -5432,
+      "buy_n": 10,
+      "sell_n": 20,
+      "breadth": 33,
+      "formed": false,
+      "leaders": [
+        {
+          "code": "5388",
+          "name": "中磊",
+          "total_lots": 3255,
+          "trust_lots": 230
+        },
+        {
+          "code": "3704",
+          "name": "合勤控",
+          "total_lots": 2598,
+          "trust_lots": 0
+        },
+        {
+          "code": "3045",
+          "name": "台灣大",
+          "total_lots": 2317,
+          "trust_lots": -2994
+        },
+        {
+          "code": "6142",
+          "name": "友勁",
+          "total_lots": 323,
+          "trust_lots": 0
+        },
+        {
+          "code": "3380",
+          "name": "明泰",
+          "total_lots": 289,
+          "trust_lots": 0
         }
       ]
     },
@@ -415,6 +374,88 @@
       ]
     },
     {
+      "sector": "資訊服務業",
+      "net_lots": 1446,
+      "trust_lots": 145,
+      "buy_n": 5,
+      "sell_n": 2,
+      "breadth": 71,
+      "formed": false,
+      "leaders": [
+        {
+          "code": "2471",
+          "name": "資通",
+          "total_lots": 840,
+          "trust_lots": 0
+        },
+        {
+          "code": "3029",
+          "name": "零壹",
+          "total_lots": 827,
+          "trust_lots": 80
+        },
+        {
+          "code": "6183",
+          "name": "關貿",
+          "total_lots": 235,
+          "trust_lots": 0
+        },
+        {
+          "code": "2480",
+          "name": "敦陽科",
+          "total_lots": 126,
+          "trust_lots": 65
+        },
+        {
+          "code": "2453",
+          "name": "凌群",
+          "total_lots": 95,
+          "trust_lots": 0
+        }
+      ]
+    },
+    {
+      "sector": "化學工業",
+      "net_lots": 1231,
+      "trust_lots": -62,
+      "buy_n": 11,
+      "sell_n": 11,
+      "breadth": 50,
+      "formed": false,
+      "leaders": [
+        {
+          "code": "1714",
+          "name": "和桐",
+          "total_lots": 965,
+          "trust_lots": 0
+        },
+        {
+          "code": "1717",
+          "name": "長興",
+          "total_lots": 410,
+          "trust_lots": -62
+        },
+        {
+          "code": "1709",
+          "name": "和益",
+          "total_lots": 187,
+          "trust_lots": 0
+        },
+        {
+          "code": "1718",
+          "name": "中纖",
+          "total_lots": 137,
+          "trust_lots": 0
+        },
+        {
+          "code": "4722",
+          "name": "國精化",
+          "total_lots": 83,
+          "trust_lots": 0
+        }
+      ]
+    },
+    {
       "sector": "鋼鐵工業",
       "net_lots": 784,
       "trust_lots": 434,
@@ -454,47 +495,6 @@
           "trust_lots": 0
         }
       ]
-    },
-    {
-      "sector": "資訊服務業",
-      "net_lots": 754,
-      "trust_lots": 625,
-      "buy_n": 6,
-      "sell_n": 3,
-      "breadth": 67,
-      "formed": false,
-      "leaders": [
-        {
-          "code": "2471",
-          "name": "資通",
-          "total_lots": 840,
-          "trust_lots": 0
-        },
-        {
-          "code": "3029",
-          "name": "零壹",
-          "total_lots": 827,
-          "trust_lots": 80
-        },
-        {
-          "code": "2468",
-          "name": "華經",
-          "total_lots": 375,
-          "trust_lots": 0
-        },
-        {
-          "code": "6183",
-          "name": "關貿",
-          "total_lots": 235,
-          "trust_lots": 0
-        },
-        {
-          "code": "2453",
-          "name": "凌群",
-          "total_lots": 95,
-          "trust_lots": 0
-        }
-      ]
     }
   ],
   "top_stocks": [
@@ -516,7 +516,7 @@
     {
       "code": "2382",
       "name": "廣達",
-      "sector": "電腦及週邊設備業",
+      "sector": "電子工業",
       "total_lots": 7646,
       "trust_lots": 13246,
       "foreign_lots": -5460,
@@ -758,7 +758,7 @@
     {
       "code": "8046",
       "name": "南電",
-      "sector": "電子工業",
+      "sector": "電子零組件業",
       "total_lots": 2191,
       "trust_lots": -2177,
       "foreign_lots": 4256
@@ -790,7 +790,7 @@
     {
       "code": "3596",
       "name": "智易",
-      "sector": "通信網路業",
+      "sector": "電子工業",
       "total_lots": 1727,
       "trust_lots": 1050,
       "foreign_lots": 646
@@ -862,7 +862,7 @@
     {
       "code": "6416",
       "name": "瑞祺電通",
-      "sector": "通信網路業",
+      "sector": "電子工業",
       "total_lots": 1061,
       "trust_lots": 0,
       "foreign_lots": 1087
@@ -886,7 +886,7 @@
     {
       "code": "2313",
       "name": "華通",
-      "sector": "電子工業",
+      "sector": "電子零組件業",
       "total_lots": 1020,
       "trust_lots": 5042,
       "foreign_lots": -3335
